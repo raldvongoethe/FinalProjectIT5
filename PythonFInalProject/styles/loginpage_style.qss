@@ -1,0 +1,83 @@
+/* Only apply background to LoginPage */
+LoginPage {
+    background: qlineargradient(
+        spread:pad,
+        x1:0, y1:0, x2:0, y2:1,
+        stop:0 #bbdefb,   /* light sky blue */
+        stop:1 #ffffff    /* soft cloud white */
+    );
+}
+
+/* Apply font-family globally */
+QWidget {
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Title */
+#title {
+    font-size: 22px;
+    font-weight: normal;
+    color: rgba(13, 71, 161, 180); /* deep blue w/ transparency */
+    margin-left: 5px;
+    letter-spacing: 1px;
+}
+
+/* Logo */
+#logo {
+    opacity: 0.8; /* blend with bg */
+}
+
+/* Input fields */
+QLineEdit {
+    border: 1px solid #90caf9;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 14px;
+    background-color: #ffffff;
+    color: #0d47a1;
+}
+
+QLineEdit:focus {
+    border: 2px solid #42a5f5;
+    background-color: #ffffff;
+}
+
+/* Login Button */
+QPushButton {
+    background-color: #42a5f5;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background-color: #1e88e5;
+}
+
+QPushButton:pressed {
+    background-color: #1565c0;
+}
+
+/* Register Button */
+#registerBtn {
+    background-color: transparent;
+    color: #0d47a1;
+    border: none;
+    font-size: 13px;
+    text-decoration: underline;
+    margin-top: 5px;
+}
+
+#registerBtn:hover {
+    color: #1e88e5;
+}
+
+/* Floating card (like cloud) */
+#formCard {
+    background-color: rgba(255, 255, 255, 200); /* semi-transparent white */
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid #e3f2fd;
+}

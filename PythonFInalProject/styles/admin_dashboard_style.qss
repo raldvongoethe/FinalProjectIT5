@@ -1,0 +1,109 @@
+
+AdminDashboard {
+    background: qlineargradient(
+        spread:pad,
+        x1:0, y1:0, x2:0, y2:1,
+        stop:0 #bbdefb,   /* light sky blue */
+        stop:1 #ffffff    /* soft cloud white */
+    );
+}
+
+QWidget {
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#dashboardTitle {
+    font-size: 26px;
+    font-weight: bold;
+    color: #0d47a1;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.dashboardCard, .dashboardSectionCard {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(33,150,243,0.08);
+    border: 1px solid #e3f2fd;
+    padding: 18px 12px;
+    margin: 10px 0;
+}
+
+.summaryCard {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(33,150,243,0.08);
+    border-left: 6px solid var(--summary-color, #42a5f5);
+    border: 1px solid #e3f2fd;
+    padding: 18px 12px;
+    margin: 10px 0;
+}
+
+.activityFrame {
+    background: #fff;
+    border-radius: 10px;
+    padding: 10px 16px;
+    margin-bottom: 8px;
+    box-shadow: 0 1px 4px rgba(33,150,243,0.06);
+}
+
+.activityDot {
+    border-radius: 8px;
+    width: 16px;
+    height: 16px;
+    margin-right: 10px;
+    display: inline-block;
+}
+
+.notificationFrame {
+    background: #fff;
+    border-radius: 10px;
+    padding: 10px 16px;
+    margin-bottom: 8px;
+    border-left: 4px solid #e53935;
+    box-shadow: 0 1px 4px rgba(229,57,53,0.06);
+}
+
+#logoutBtn {
+    background-color: #42a5f5;
+    color: white;
+    border-radius: 10px;
+    padding: 8px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+#logoutBtn:hover {
+    background-color: #1e88e5;
+}
+
+#logoutBtn:pressed {
+    background-color: #1565c0;
+}
+
+#recentActivityTitle {
+    font-size: 18px;
+    font-weight: 500;
+    color: #0d47a1;
+    margin-bottom: 10px;
+}
+
+#recentActivityList {
+    font-size: 14px;
+    color: #333;
+}
+
+/* Graph containers */
+.graphContainer {
+    background: #fff;
+    border-radius: 15px;
+    border: 1px solid #e3f2fd;
+    padding: 10px 10px 0 10px;
+    margin: 10px;
+}
+
+.scrollArea {
+    border: none;
+    background: transparent;
+}

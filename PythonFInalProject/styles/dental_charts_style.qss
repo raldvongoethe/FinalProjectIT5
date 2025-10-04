@@ -1,0 +1,62 @@
+/* Dental Charts Page Styles - Blue Sky Theme */
+QWidget {
+    background: #f7fbff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+#chartsTitle, #chartsSubtitle {
+    background: transparent;
+}
+#chartsTitle {
+    font-size: 32px;
+    font-weight: bold;
+    color: #222;
+    margin-bottom: 0px;
+}
+#chartsSubtitle {
+    font-size: 18px;
+    color: #789;
+    margin-bottom: 18px;
+}
+QLineEdit {
+    background: #f7f7fa;
+    border-radius: 8px;
+    border: 1.5px solid #e3e3e3;
+    font-size: 16px;
+    padding-left: 36px;
+    color: #222;
+}
+QFrame#patientCard {
+    background: #fff;
+    border-radius: 18px;
+    border: 1.5px solid #e3e3e3;
+    padding: 18px 24px 18px 24px;
+}
+QLabel#statusActive {
+    background: #00d26a;
+    color: #fff;
+    border-radius: 8px;
+    padding: 4px 16px;
+    font-size: 14px;
+    font-weight: 500;
+}
+QLabel#statusInactive {
+    background: #e0e0e0;
+    color: #333;
+    border-radius: 8px;
+    padding: 4px 16px;
+    font-size: 14px;
+    font-weight: 500;
+}
+QPushButton#viewProfileBtn {
+    border: 1.5px solid #42a5f5;
+    color: #1976d2;
+    background: #fff;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 0;
+    margin-top: 10px;
+}
+QPushButton#viewProfileBtn:hover {
+    background: #e3f2fd;
+}

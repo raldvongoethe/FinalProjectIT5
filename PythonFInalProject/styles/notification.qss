@@ -1,0 +1,118 @@
+/* Notification Styles - Blue Sky Theme */
+QWidget {
+    background: #f7fbff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+#notificationTitle, #notificationSubtitle {
+    background: transparent;
+}
+#notificationTitle {
+    font-size: 32px;
+    font-weight: bold;
+    color: #222;
+    margin-bottom: 0px;
+}
+#notificationSubtitle {
+    font-size: 18px;
+    color: #789;
+    margin-bottom: 18px;
+}
+#notifSummaryCard {
+    background: #fff;
+    border-radius: 16px;
+    border: 2px solid #e3e3e3;
+    padding: 18px 32px;
+    margin-bottom: 0px;
+    min-width: 220px;
+    min-height: 90px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+#notifSummaryCard.red {
+    border-color: #e53935;
+}
+#notifSummaryCard.orange {
+    border-color: #fb8c00;
+}
+#notifSummaryCard.blue {
+    border-color: #1976d2;
+}
+#notifSummaryCard.green {
+    border-color: #00d26a;
+}
+#notifSummaryTitle {
+    font-size: 17px;
+    color: #222;
+    font-weight: 500;
+}
+#notifSummaryValue.red {
+    color: #e53935;
+    font-size: 28px;
+    font-weight: bold;
+}
+#notifSummaryValue.orange {
+    color: #fb8c00;
+    font-size: 28px;
+    font-weight: bold;
+}
+#notifSummaryValue.blue {
+    color: #1976d2;
+    font-size: 28px;
+    font-weight: bold;
+}
+#notifSummaryValue.green {
+    color: #00d26a;
+    font-size: 28px;
+    font-weight: bold;
+}
+#notifSummaryIcon {
+    font-size: 24px;
+    margin-left: 8px;
+    vertical-align: middle;
+}
+QFrame#notificationCard {
+    background: #fff;
+    border-radius: 16px;
+    border: 1.5px solid #e3e3e3;
+    padding: 18px 24px 18px 24px;
+    margin-bottom: 18px;
+}
+QLabel#notifUnread {
+    font-weight: bold;
+    color: #1976d2;
+}
+QLabel#notifRead {
+    color: #888;
+}
+QLabel#notifTime {
+    font-size: 13px;
+    color: #aaa;
+    margin-left: 8px;
+}
+QPushButton#markReadBtn, QPushButton#markUnreadBtn {
+    background: #fff;
+    color: #42a5f5;
+    border: 2px solid #42a5f5;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 4px 16px;
+    margin-right: 8px;
+}
+QPushButton#markReadBtn:hover, QPushButton#markUnreadBtn:hover {
+    background: #e3f2fd;
+}
+QPushButton#deleteBtn {
+    background: #fff;
+    color: #e53935;
+    border: 2px solid #e53935;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 4px 16px;
+}
+QPushButton#deleteBtn:hover {
+    background: #ffebee;
+}

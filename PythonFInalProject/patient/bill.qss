@@ -1,0 +1,237 @@
+#BillPage {
+    background: #f5f8fc;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1e2a38;
+}
+
+#Header {
+    background: #4da6ff;
+    color: white;
+}
+
+#HeaderTitle {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#WelcomeLabel {
+    background: white;
+    color: #4da6ff;
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+#LogoutBtn {
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 14px;
+}
+
+/* Titles */
+#PageTitle {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+#PageSubtitle {
+    font-size: 14px;
+    color: #6c7a89;
+    margin-bottom: 12px;
+}
+
+/* Cards */
+#Card {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #e1e8f0;
+    padding: 20px;
+    margin-bottom: 22px;
+}
+
+#CardTitle {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+#CardSubtitle {
+    font-size: 13px;
+    color: #6c7a89;
+    margin-bottom: 10px;
+}
+
+/* Summary Cards */
+#SummaryCard {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #e1e8f0;
+    flex: 1;
+}
+
+#SummaryIcon {
+    font-size: 24px;
+    color: #4da6ff;
+}
+
+#SummaryTitle {
+    font-size: 12px;
+    color: #6c7a89;
+}
+
+#SummaryAmount {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e2a38;
+}
+
+#SummarySubtitle {
+    font-size: 12px;
+    color: #999;
+}
+
+/* Bill Items - key fix: more vertical padding and height for paid items' receipt visibility */
+#BillItem {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px 16px;  /* ↑ Asymmetric: more top/bottom padding (20px) to prevent vertical cutoff */
+    margin-bottom: 12px;
+    min-height: 110px;  /* ↑ Increased to 110px - gives extra room for "Receipt" without overlap */
+    border-left: 6px solid;
+}
+
+/* Status bars */
+#StatusBar_Unpaid, #StatusBar_Overdue {
+    background: #ff9900;
+    border-radius: 3px;
+}
+
+#StatusBar_Paid {
+    background: #00cc66;
+    border-radius: 3px;
+}
+
+/* Bill text - tighter margins to fit more content */
+#BillTitle {
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 1px;  /* ↓ Reduced for compact stack */
+}
+#BillDoctor {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 1px;  /* ↓ Reduced */
+}
+#BillDates {
+    font-size: 11px;  /* ↓ Slightly smaller font to shorten line and reduce push */
+    color: #999;
+    margin-bottom: 2px;  /* ↓ Tighter before amount */
+    line-height: 1.2;  /* Compress vertical space */
+}
+#BillAmount {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1e2a38;
+    margin-bottom: 4px;  /* Keep space before buttons */
+}
+
+/* Status badges - add top margin for paid items to separate from amount */
+#BillStatus_Unpaid, #BillStatus_Overdue {
+    background: #ff9900;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    margin-bottom: 4px;  /* Consistent bottom margin */
+}
+#BillStatus_Paid {
+    background: #00cc66;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    margin-top: 2px;  /* ↑ Small top margin to lift above amount */
+    margin-bottom: 4px;
+}
+
+/* Buttons - extra height/width for Receipt to ensure no text cutoff */
+#ViewBtn, #PayNowBtn, #ReceiptBtn, #PaymentMethodBtn, #PayNowDialogBtn, #ProcessPaymentBtn, #DownloadBtn {
+    background: transparent;
+    border: 1px solid #4da6ff;
+    color: #4da6ff;
+    border-radius: 6px;
+    padding: 10px 18px;  /* ↑ Increased padding (was 8x16) for taller/wider buttons */
+    font-size: 12px;
+    min-width: 90px;  /* ↑ Bumped min-width to 90px - "Receipt" needs ~80px, extra for safety */
+    min-height: 28px;  /* ↑ Explicit min-height to prevent squish */
+}
+#PayNowBtn, #PayNowDialogBtn, #ProcessPaymentBtn {
+    background: #4da6ff;
+    color: white;
+    border: none;
+    min-width: 95px;  /* Wider for "Pay Now" */
+    min-height: 28px;
+}
+#ReceiptBtn {
+    min-width: 92px;  /* Specific: Ensures "Receipt" fits fully */
+    min-height: 28px;
+}
+#ViewBtn:hover, #PayNowBtn:hover, #ReceiptBtn:hover {
+    background: #e6f2ff;
+}
+#PayNowDialogBtn:hover, #ProcessPaymentBtn:hover {
+    background: #357abd;
+}
+
+/* Payment Methods */
+#PaymentMethodBtn {
+    flex: 1;
+    padding: 12px;
+    text-align: left;
+    min-height: 50px;
+}
+
+/* Dialogs */
+#BillDetailsDialog, #PaymentDialog, #ReceiptDialog, #SuccessDialog {
+    background: #fff;
+    border-radius: 12px;
+}
+
+#DialogTitle {
+    font-size: 20px;
+    font-weight: bold;
+}
+#DialogSubtitle {
+    font-size: 14px;
+    color: #6c7a89;
+}
+#DetailKey {
+    font-size: 14px;
+    color: #555;
+    font-weight: bold;
+}
+#DetailValue {
+    font-size: 14px;
+    color: #333;
+}
+#DescriptionValue {
+    background: #f5f5f5;
+    padding: 8px;
+    border-radius: 8px;
+    font-style: italic;
+}
+#ReceiptKey {
+    font-size: 13px;
+    color: #555;
+}
+#ReceiptValue {
+    font-size: 13px;
+    color: #333;
+    font-weight: bold;
+}
+#SuccessText {
+    font-size: 14px;
+    color: #00cc66;
+}
+#SaveCardCheckbox {
+    color: #6c7a89;
+}

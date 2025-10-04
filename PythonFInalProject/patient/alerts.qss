@@ -1,0 +1,199 @@
+#AlertsPage {
+    background: #f5f8fc;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1e2a38;
+}
+
+/* Titles */
+#PageTitle {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+#PageSubtitle {
+    font-size: 14px;
+    color: #6c7a89;
+    margin-bottom: 12px;
+}
+
+/* Top Bar */
+#TopBar {
+    background: #fff;
+    border-radius: 8px;
+    padding: 12px;
+    border: 1px solid #e1e8f0;
+}
+#UnreadLabel {
+    font-size: 14px;
+    color: #6c7a89;
+}
+#MarkAllBtn {
+    background: #4da6ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+}
+#MarkAllBtn:hover {
+    background: #357abd;
+}
+
+/* Urgent Banner */
+#UrgentBanner {
+    background: #ffebee;
+    border: 1px solid #ffcdd2;
+    border-radius: 8px;
+    color: #c62828;
+}
+#BannerTitle {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+#BannerSubtitle {
+    font-size: 14px;
+    color: #c62828;
+}
+
+/* Category Tabs */
+#CategoryTabs {
+    background: #fff;
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid #e1e8f0;
+}
+#CategoryTab {
+    background: #f5f8fc;
+    border-radius: 8px;
+    padding: 8px;
+    min-width: 80px;
+}
+#CategoryIcon {
+    font-size: 20px;
+}
+#CategoryCount_Urgent,
+#CategoryCount_Appointments,
+#CategoryCount_Payments,
+#CategoryCount_Results {
+    font-size: 18px;
+    font-weight: bold;
+    color: #4da6ff;
+}
+#CategoryName {
+    font-size: 12px;
+    color: #6c7a89;
+    text-align: center;
+}
+
+/* Cards */
+#Card {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #e1e8f0;
+    padding: 20px;
+    margin-bottom: 22px;
+}
+#CardTitle {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+#CardSubtitle {
+    font-size: 13px;
+    color: #6c7a89;
+    margin-bottom: 10px;
+}
+
+/* Notification Items */
+#NotificationItem {
+    background: #fff;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 12px;
+    min-height: 80px;
+    border: 1px solid #e1e8f0;
+}
+#NotifIcon {
+    font-size: 24px;
+    color: #4da6ff;
+    margin-bottom: 4px;
+}
+#NotifTitle {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+#NotifDesc {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 4px;
+}
+#NotifDate {
+    font-size: 12px;
+    color: #999;
+    font-style: italic;
+}
+
+/* Buttons */
+#MarkReadBtn, #ViewDetailsBtn, #PayNowBtn, #CloseBtn {
+    background: transparent;
+    border: 1px solid #4da6ff;
+    color: #4da6ff;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 12px;
+    min-width: 80px;
+}
+#PayNowBtn {
+    background: #4da6ff;
+    color: white;
+    border: none;
+}
+#MarkReadBtn:hover, #ViewDetailsBtn:hover {
+    background: #e6f2ff;
+}
+#PayNowBtn:hover {
+    background: #357abd;
+}
+#CloseBtn {
+    background: #f5f5f5;
+    color: #999;
+    border: 1px solid #e1e8f0;
+    min-width: 30px;
+    padding: 4px;
+}
+#CloseBtn:hover {
+    background: #ffebee;
+    color: #c62828;
+}
+
+/* Dialogs */
+#DetailsDialog, #PaymentDialog, #SuccessDialog {
+    background: #fff;
+    border-radius: 12px;
+}
+#DialogTitle {
+    font-size: 18px;
+    font-weight: bold;
+}
+#DialogDesc, #DialogDate, #DialogDetails {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 8px;
+}
+#SuccessText {
+    font-size: 14px;
+    color: #00cc66;
+    text-align: center;
+}
+#ProcessPaymentBtn {
+    background: #4da6ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 14px;
+}
+#ProcessPaymentBtn:hover {
+    background: #357abd;
+}

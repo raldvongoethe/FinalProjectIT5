@@ -1,0 +1,37 @@
+
+/* Patient Profile Dialog Styles - Blue Sky Theme */
+QWidget {
+    background: #f7fbff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+#profileTitle {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1976d2;
+    margin-bottom: 8px;
+}
+#profileSectionTitle {
+    font-size: 17px;
+    color: #1976d2;
+    font-weight: 500;
+    margin-top: 18px;
+    margin-bottom: 6px;
+}
+#profileInfoLabel {
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 2px;
+}
+#profileInfoValue {
+    font-size: 15px;
+    color: #1976d2;
+    margin-bottom: 8px;
+}
+#profileNotes {
+    background: #fff;
+    border-radius: 8px;
+    border: 1.5px solid #e3e3e3;
+    padding: 10px;
+    font-size: 15px;
+    color: #333;
+}

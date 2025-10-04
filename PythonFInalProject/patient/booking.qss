@@ -1,0 +1,85 @@
+#BookingPage {
+    background: #f5f8fc;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1e2a38;
+}
+
+/* CARDS */
+#BookingPage #Card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 20px;
+    border: 1px solid #e0e8f0;
+    box-shadow: 0px 1px 3px rgba(0,0,0,0.05);
+}
+
+/* LABELS */
+#BookingPage QLabel {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 4px 0;
+    color: #333;
+}
+
+/* INPUTS */
+#BookingPage QComboBox,
+#BookingPage QDateEdit,
+#BookingPage QTimeEdit,
+#BookingPage QTextEdit {
+    background: #f9fbff;
+    border: 1.5px solid #d6e4f5;
+    border-radius: 8px;
+    padding: 7px 10px;
+}
+#BookingPage QComboBox:focus,
+#BookingPage QDateEdit:focus,
+#BookingPage QTimeEdit:focus,
+#BookingPage QTextEdit:focus {
+    border: 1.5px solid #2a6fdb;
+    background: #ffffff;
+}
+
+/* BUTTON */
+#BookingPage QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                 stop:0 #4da6ff, stop:1 #2a6fdb);
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+#BookingPage QPushButton:hover {
+    background: #1c5fd1;
+}
+
+/* DOCTOR CARDS */
+#BookingPage #DoctorCard {
+    background: #ffffff;
+    border: 1px solid #e1e8f0;
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+}
+#StatusItem {
+    background: #ffffff;
+    border-bottom: 1px solid #eef2f6;
+    padding: 6px;  /* 👈 visible padding inside item */
+}
+
+#StatusText {
+    font-size: 14px;
+    color: #1e2a38;
+}
+
+#StatusConfirmed::before {
+    content: "✔ ";
+}
+#StatusPending::before {
+    content: "⏳ ";
+}
+#StatusPaid::before {
+    content: "💰 ";
+}
+#StatusUnpaid::before {
+    content: "❌ ";
+}
